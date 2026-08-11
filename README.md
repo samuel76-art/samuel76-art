@@ -3,14 +3,14 @@ Welcome!
 
 I'm Samuel! Let me tell you a little about myself :D
 
-🎓 Software Engineering student (6th period) at UMC, focused on Object-Oriented Development
+🎓 Software Engineering student, focused on Object-Oriented Development
 ☕ Java | 🐍 Python | 🗄️ MySQL | 📱 Flutter
 🧩 OOP Analysis & Implementation | 🔄 Agile Methods | 🏛️ Design Patterns | 📊 Business Intelligence
 🚀 Building projects, learning every day, and growing as a developer.
 <br>
 About me
 
-I'm currently studying Software Engineering at UMC, with a strong focus on Object-Oriented Analysis and Implementation.
+I'm currently studying Software Engineering , with a strong focus on Object-Oriented Analysis and Implementation.
 
 I'm interested in Java and Python development, mobile apps with Flutter, databases (MySQL), design patterns, agile methodologies, and clean code.
 
