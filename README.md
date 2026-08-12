@@ -20,9 +20,5 @@ Mostrar Imagem Mostrar Imagem
 
 🛠️ Tech Stack
 <p align="left"> <img src="https://skillicons.dev/icons?i=java,python,mysql,flutter,git,github,idea,androidstudio" /> </p>
-🚀 Featured Project
-📌 Nome do Projeto
-
-Breve descrição do que o projeto faz e quais tecnologias você usou.
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=samuel76-art&label=Profile%20views&color=0e75b6&style=flat" alt="samuel76-art" /> </p>
