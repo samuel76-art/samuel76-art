@@ -16,7 +16,6 @@ I'm interested in Java and Python development, mobile apps with Flutter, databas
 
 🚀 Always learning. Always building.
 
-Mostrar Imagem Mostrar Imagem
 
 🛠️ Tech Stack
 <p align="left"> <img src="https://skillicons.dev/icons?i=java,python,mysql,flutter,git,github,idea,androidstudio" /> </p>
